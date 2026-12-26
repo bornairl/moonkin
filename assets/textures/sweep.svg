@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" preserveAspectRatio="none">
+ <defs>
+  <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+   <circle cx="2" cy="2" r="1.23" fill="#0B0B0D"/>
+  </pattern>
+  <linearGradient id="wear" x2="0.85" y2=".32">
+   <stop stop-color="white"/><stop offset=".45" stop-color="#333"/><stop offset=".63" stop-color="black"/><stop offset="1" stop-color="white"/>
+  </linearGradient>
+  <mask id="fade"><rect width="1000" height="700" fill="url(#wear)"/></mask>
+  <g id="ribbons">
+   <path d="M303 -20Q276 45 230 90L303 43Q264 122 146 272Q263 135 531 -20Z"/>
+   <path d="M1020 8Q878 298 535 360L549 332Q425 387 -20 490L-20 517Q180 435 533 498Q746 539 920 488Q820 535 710 538Q1030 453 867 659Q935 622 1020 596L1020 464Q770 535 542 445Q607 386 1020 212Z"/>
+  </g>
+ </defs>
+ <use href="#ribbons" fill="#4840EB"/>
+ <use href="#ribbons" fill="url(#dots)" mask="url(#fade)"/>
+ <path d="M-10 357L161 262Q-22 395 39 606Q53 675 139 683Q38 686 -10 713Z" fill="#E5E3DD"/>
+ <path d="M-10 357L161 262Q-22 395 39 606Q53 675 139 683Q38 686 -10 713Z" fill="url(#dots)"/>
+</svg>

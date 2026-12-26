@@ -1,0 +1,21 @@
+:root {
+  --blue: #4840eb;
+  --charcoal: #171725;
+  --black: #0b0b0d;
+  --paper: #e5e3dd;
+  --line: 1px solid rgb(229 227 221 / 36%);
+  --display: "Barlow Condensed", Impact, sans-serif;
+  --heading: Oswald, sans-serif;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --body: Raleway, sans-serif;
+  --mono: "Space Mono", monospace;
+  --edge: 5vw;
+  --space: clamp(32px, 4vw, 88px);
+  --fast: 16s;
+  --middle: 24s;
+  --slow: 32s;
+  --drift: 15s;
+  --hover: 220ms;
+  --entrance: 550ms;
+  --reveal: 420ms;
+}

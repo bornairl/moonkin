@@ -1,0 +1,71 @@
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes shift {
+  to {
+    transform: translateY(-4px);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+}
+@keyframes uncover {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(-12%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .track {
+    transform-origin: 0 0;
+    animation: spin var(--fast) linear infinite;
+  }
+  .track:nth-of-type(2) {
+    animation-duration: var(--middle);
+    animation-direction: reverse;
+  }
+  .track:nth-of-type(3) {
+    animation-duration: var(--slow);
+  }
+  .opening:before {
+    animation: shift var(--drift) ease-in-out alternate infinite;
+  }
+  .paused .track,
+  .paused .opening:before,
+  .offscreen .track,
+  .offscreen:before {
+    animation-play-state: paused;
+  }
+  .hero h1 span {
+    animation: uncover var(--entrance) ease-out backwards;
+  }
+  .hero h1 span + span {
+    animation-delay: 120ms;
+  }
+  .identity {
+    animation: rise var(--entrance) 200ms backwards;
+  }
+  .arrived {
+    animation: rise var(--reveal) ease-out;
+  }
+  .poster img,
+  .gallery i {
+    transition: transform var(--hover);
+  }
+  .gallery a:is(:hover, :focus-visible) img {
+    transform: scale(1.012);
+  }
+  .gallery a:is(:hover, :focus-visible) i {
+    transform: translate(2px, -2px);
+  }
+}
+.gallery a:is(:hover, :focus-visible) {
+  border-color: var(--paper);
+}
